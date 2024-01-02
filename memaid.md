@@ -1,6 +1,6 @@
 Welcome to the mudupub wiki!
 
-::: mermaid
+``` mermaid
 sequenceDiagram 
     Alice->>John: Hello John, how are you?
     loop Healthcheck
@@ -10,4 +10,4 @@ sequenceDiagram
     John-->>Alice: Great!
     John->>Bob: How about you?
     Bob-->>John: Jolly good!
-:::
+```
